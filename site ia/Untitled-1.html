@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Perfil - Orkut</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef3f5;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .header {
+            background-color: #ED2590;
+            padding: 10px;
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .profile-left {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            width: 250px;
+        }
+
+        .profile-right {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            flex-grow: 1;
+        }
+
+        .profile-photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 56px;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+        }
+
+        .profile-info {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        .personal-info {
+            border-top: 1px solid #ddd;
+            margin-top: 10px;
+            padding-top: 10px;
+        }
+
+        .personal-info p {
+            margin: 5px 0;
+            font-size: 13px;
+        }
+
+        .personal-info strong {
+            color: #666;
+        }
+
+        .friends-box {
+            border: 1px solid #ddd;
+            padding: 10px;
+        }
+
+        .friends-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .friend-item {
+            text-align: center;
+        }
+
+        .friend-photo {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin: 0 auto 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            color: #ED2590;
+            font-size: 18px;
+            margin-top: 0;
+        }
+
+        .status-box {
+            background: #eef3f5;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+
+        .famosos-box {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>orkut</h1>
+    </div>
+
+    <div class="container">
+        <div class="profile-left">
+            <div class="profile-photo" style="background:#ED2590;">ND</div>
+            <h2>Natanael Dos Santos</h2>
+            
+            <div class="personal-info">
+                <p><strong>relacionamento:</strong> solteiro(a)</p>
+                <p><strong>aniversário:</strong> 03 de janeiro</p>
+                <p><strong>idade:</strong> 15</p>
+                <p><strong>moro:</strong> Matelândia</p>
+                <p><strong>país:</strong> Brasil</p>
+                <p><strong>cidade natal:</strong> Matelândia</p>
+                <p><strong>altura:</strong> 1,76m</p>
+                <p><strong>humor:</strong> feliz :)</p>
+                <p><strong>fumo:</strong> não</p>
+                <p><strong>bebo:</strong> não</p>
+                <p><strong>filhos:</strong> não</p>
+                <p><strong>animais de estimação:</strong> sim</p>
+                <p><strong>escolaridade:</strong> superior completo</p>
+                <p><strong>idiomas:</strong> português</p>
+                <p><strong>interesses no orkut:</strong>
+                    <br>- amigos
+                    <br>- contatos profissionais
+                </p>
+                <p><strong>quem sou eu:</strong> 
+                    <br>Uma pessoa divertida que adora fazer novos amigos!</p>
+            </div>
+        </div>
+
+        <div class="profile-right">
+            <div class="status-box">
+                <strong>Humor:</strong> feliz :)
+            </div>
+
+            <div class="profile-info">
+                <h2>Perfil</h2>
+                <p><strong>Interesses:</strong> Fazer amigos</p>
+                <p><strong>Músicas:</strong> Todas, menos as criminosas</p>
+                <p><strong>Filmes:</strong> Comédia, Ação</p>
+                <p><strong>Livros:</strong> Ação, Aventura</p>
+                <p><strong>Esportes:</strong> Futebol, Ping Pong</p>
+                <p><strong>Comidas:</strong> Italiana</p>
+            </div>
+
+            <div class="friends-box">
+                <h2>Amigos (12)</h2>
+                <div class="friends-grid">
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#3498db;">MA</div>
+                        <p>Matheus</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#e74c3c;">GS</div>
+                        <p>Gabriel Civa</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#2ecc71;">AL</div>
+                        <p>Alessandro</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#9b59b6;">AR</div>
+                        <p>Arthur</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#f39c12;">RY</div>
+                        <p>Ryan</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#1abc9c;">JL</div>
+                        <p>Joseph Lincol</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#e67e22;">DB</div>
+                        <p>Diego</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#8e44ad;">EL</div>
+                        <p>Zé do Cachimbo</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#16a085;">WA</div>
+                        <p>Wagner</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#d35400;">CR</div>
+                        <p>Camila Rocha</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#2980b9;">LF</div>
+                        <p>Lucas Ferreira</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#c0392b;">PG</div>
+                        <p>Patrícia Gomes</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="famosos-box">
+                <h2>Famosos que eu curto</h2>
+                <div class="friends-grid">
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#ED2590;">AN</div>
+                        <p>Anitta</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#27ae60;">NJ</div>
+                        <p>Neymar Jr</p>
+                    </div>
+                    <div class="friend-item">
+                        <div class="friend-photo" style="background:#2c3e50;">WN</div>
+                        <p>Whindersson Nunes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
